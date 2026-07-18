@@ -1,0 +1,27 @@
+modelo basico de datos para plataforma de veeduria comunitaria
+
+Entidad: Reporte
+
+Campos principales:
+- id: Número único de identificación
+- categoria: Tipo de incidencia, ej. Alumbrado, Vías
+- sector: Barrio o comuna general del hecho
+- evidencia_url: Enlace a la foto o video adjunto
+- fecha_creacion: Fecha y hora del registro
+
+Propósito:
+Almacenar la información pública y técnica de las denuncias ciudadanas
+para que el comité de veedores pueda visualizarlas en la plataforma.
+
+
+Entidad: Alerta
+
+Campos principales:
+- id: (Número único de la notificación)
+- reporte_id: (Relación con el reporte originario)
+- estado_envio: (Confirmación de enviado o fallido)
+- fecha_notificacion: (Fecha y hora de envío a Telegram)
+
+Propósito:
+Registrar el historial de notificaciones enviadas al canal de Telegram
+para auditar que el sistema de automatización funcione correctamente.

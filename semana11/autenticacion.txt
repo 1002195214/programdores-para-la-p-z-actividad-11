@@ -1,0 +1,15 @@
+¿que es un login?
+El login es el proceso de autenticación mediante el cual un usuario
+valida su identidad en una aplicación introduciendo sus credenciales,
+como su correo y contraseña. 
+
+¿Por qué algunas rutas deben estar protegidas?
+Es fundamental proteger ciertas rutas de la plataforma para asegurar
+que solo los usuarios autorizados o administradores accedan a funciones
+críticas del sistema.
+
+¿Qué tipo de información no debería exponerse públicamente?
+Bajo ninguna circunstancia debe exponerse públicamente 
+información sensible como contraseñas, tokens de acceso, registros
+de auditoría interna, configuraciones del servidor o datos personales
+de los ciudadanos.

@@ -1,0 +1,8 @@
+Una plataforma de participación ciudadana necesita bases de datos, autenticación y 
+protección de información para garantizar su legitimidad. La base de datos organiza, 
+almacena y procesa de forma eficiente las propuestas, votos y opiniones de los ciudadanos. 
+La autenticación de usuarios es vital para validar la identidad de los participantes, 
+evitando perfiles falsos y fraudes en las votaciones. Por su parte, la protección de la 
+información blinda los datos personales y las opiniones sensibles contra ciberataques o 
+filtraciones. Estas tres herramientas juntas construyen un entorno digital transparente que 
+genera confianza ciega en los procesos democráticos. 

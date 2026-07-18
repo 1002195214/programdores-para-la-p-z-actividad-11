@@ -1,0 +1,18 @@
+Descripcion de interfaz simple para plataforma de veeduria comunitaria
+
+1. Visita de causas disponibles 
+Se presenta como una sección central con tarjetas ordenadas
+cronológicamente. Cada tarjeta muestra de forma pública la información
+de la irregularidad registrada para que cualquier vecino pueda auditar
+el caso.
+
+2. Formulario para crear una causa
+Un formulario limpio con acceso restringido para los ciudadanos
+autenticados, compuesto por los siguientes elementos:
+- Campo de texto corto: Título de la causa (ej. "Bache peligroso en
+Calle 5").
+- Área de texto largo: Descripción detallada de la irregularidad.
+- Selector desplegable: Categoría (Vías, Alumbrado, Seguridad, Aseo).
+- Botón de adjunto: "Subir Foto / Video" para cargar la evidencia visual.
+- Selector de mapa: Botón para "Fijar ubicación actual" mediante GPS.
+- Botón de acción: "Publicar Causa".
